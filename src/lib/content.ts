@@ -1,7 +1,7 @@
 export const profile = {
   name: "Abdul Rehman",
   initials: "AR",
-  location: "Karachi",
+  location: "Lahore",
   email: "rehman678@gmail.com",
   phone: "03334785050",
   phoneDisplay: "0333 4785050",

@@ -36,7 +36,7 @@ export function Contact() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-muted-foreground">
-          © 2026 {profile.name}. Karachi.
+          © 2026 {profile.name}. Lahore.
         </p>
       </div>
     </footer>

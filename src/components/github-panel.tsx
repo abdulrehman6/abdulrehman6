@@ -97,7 +97,7 @@ export async function GithubPanel() {
             Recent public activity
           </h3>
           <p className="mt-2 text-sm text-muted-foreground">
-            Times are in Karachi (PKT).
+            Times are in Lahore (PKT).
           </p>
           {events.length === 0 ? (
             <p className="mt-6 rounded-2xl border border-dashed border-border px-5 py-8 text-sm text-muted-foreground">

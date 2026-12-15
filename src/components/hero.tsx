@@ -27,7 +27,7 @@ export function Hero() {
           {profile.name}
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-foreground/80 sm:text-xl">
-          I build the interface and the API together, from Karachi. The public
+          I build the interface and the API together, from Lahore. The public
           work is MERN applications, plus a first machine-learning notebook.
         </p>
         <p className="mt-4 max-w-2xl font-mono text-sm leading-relaxed text-muted-foreground">
