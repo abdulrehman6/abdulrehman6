@@ -1,6 +1,6 @@
-# Sajid Ahmed
+# Abdul Rehman
 
-A profile page for Sajid Ahmed, a MERN stack developer in Karachi. It follows his public GitHub profile: the bio, the skills on the profile README, six written-up repositories, and the rest of the public repository list.
+A profile page for Abdul Rehman, a MERN stack developer in Karachi. It follows the shape of a public GitHub profile: the bio, the skills, six written-up repositories, and the rest of the public repository list.
 
 ## Run locally
 

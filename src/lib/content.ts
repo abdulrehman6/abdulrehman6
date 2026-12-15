@@ -1,15 +1,11 @@
 export const profile = {
-  name: "Sajid Ahmed",
-  login: "sajid-ahmed2816",
+  name: "Abdul Rehman",
+  initials: "AR",
   location: "Karachi",
-  email: "sajid.ahmed2816@gmail.com",
-  github: "https://github.com/sajid-ahmed2816",
-  linkedin: "https://www.linkedin.com/in/sajid-ahmed-9b5089279",
-  discord: "https://discord.com/users/sajidd_dev",
-  discordHandle: "sajidd_dev",
-  portfolio: "https://sajid-mern-dev.vercel.app/",
-  avatar: "https://avatars.githubusercontent.com/u/115569681?v=4",
-  joined: "2022-10-11T14:58:23Z",
+  email: "rehman678@gmail.com",
+  phone: "03334785050",
+  phoneDisplay: "0333 4785050",
+  phoneHref: "tel:+923334785050",
 }
 
 export const now = [

@@ -49,9 +49,14 @@ function publicHomepage(name: string, homepage: string | null) {
 
 function presentRepo(repo: GhRepo): GhRepo {
   const description = repo.description?.trim()
+  const name = repo.name === USER ? "profile-readme" : repo.name
   return {
     ...repo,
-    description: description || blurbs[repo.name] || null,
+    name,
+    description:
+      repo.name === USER
+        ? "Profile repository for the GitHub README."
+        : description || blurbs[repo.name] || null,
     homepage: publicHomepage(repo.name, repo.homepage),
   }
 }

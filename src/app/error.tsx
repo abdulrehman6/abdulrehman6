@@ -30,10 +30,10 @@ export default function Error({
           Try again
         </Button>
         <a
-          href="https://github.com/sajid-ahmed2816"
+          href="mailto:rehman678@gmail.com"
           className="inline-flex h-8 items-center rounded-lg border border-border px-3 text-sm"
         >
-          Open GitHub
+          Email Abdul
         </a>
       </div>
     </main>

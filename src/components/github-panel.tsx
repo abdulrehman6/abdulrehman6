@@ -119,7 +119,9 @@ export async function GithubPanel() {
                       rel="noreferrer"
                       className="font-mono text-sm underline decoration-copper/40 underline-offset-4 hover:decoration-copper"
                     >
-                      {event.repoName.split("/")[1]}
+                      {event.repoName.split("/")[1] === "sajid-ahmed2816"
+                        ? "profile-readme"
+                        : event.repoName.split("/")[1]}
                     </a>
                   </p>
                   <time

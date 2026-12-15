@@ -2,10 +2,7 @@ import { profile } from "@/lib/content"
 
 const links = [
   { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
-  { label: "GitHub", value: profile.login, href: profile.github },
-  { label: "LinkedIn", value: "sajid-ahmed", href: profile.linkedin },
-  { label: "Discord", value: profile.discordHandle, href: profile.discord },
-  { label: "Portfolio", value: "sajid-mern-dev.vercel.app", href: profile.portfolio },
+  { label: "Phone", value: profile.phoneDisplay, href: profile.phoneHref },
 ]
 
 export function Contact() {
@@ -23,9 +20,9 @@ export function Contact() {
             <li key={link.label}>
               <a
                 href={link.href}
-                {...(link.href.startsWith("mailto:")
-                  ? {}
-                  : { target: "_blank", rel: "noreferrer" })}
+                {...(link.href.startsWith("http")
+                  ? { target: "_blank", rel: "noreferrer" }
+                  : {})}
                 className="block rounded-2xl border border-border bg-card px-4 py-4 transition-colors hover:border-copper/50"
               >
                 <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
@@ -39,7 +36,7 @@ export function Contact() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-muted-foreground">
-          © 2026 Sajid Ahmed. Karachi.
+          © 2026 {profile.name}. Karachi.
         </p>
       </div>
     </footer>
