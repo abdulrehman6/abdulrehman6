@@ -12,7 +12,7 @@ export function Featured() {
           Selected work
         </h2>
         <p className="max-w-sm text-sm text-muted-foreground">
-          Six public repositories, written up from their own READMEs.
+          Public work from github.com/abdulrehman6.
         </p>
       </div>
       <ul className="grid gap-4 md:grid-cols-2">

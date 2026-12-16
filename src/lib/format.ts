@@ -20,6 +20,16 @@ function asDate(iso: string) {
   return Number.isNaN(date.getTime()) ? null : date
 }
 
+export function formatMonth(iso: string) {
+  const date = asDate(iso)
+  if (!date) return ""
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Karachi",
+    month: "short",
+    year: "numeric",
+  }).format(date)
+}
+
 export function formatDay(iso: string) {
   const date = asDate(iso)
   return date ? dayFormat.format(date) : ""

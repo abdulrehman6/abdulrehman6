@@ -3,6 +3,8 @@ import { profile } from "@/lib/content"
 const links = [
   { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
   { label: "Phone", value: profile.phoneDisplay, href: profile.phoneHref },
+  { label: "Website", value: "abdulrehman.cc", href: profile.website },
+  { label: "GitHub", value: "abdulrehman6", href: profile.github },
 ]
 
 export function Contact() {
@@ -13,7 +15,7 @@ export function Contact() {
           Contact
         </p>
         <h2 className="mt-3 max-w-xl font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">
-          Feel free to reach me about MERN work.
+          Feel free to reach me about backend and AI work.
         </h2>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {links.map((link) => (

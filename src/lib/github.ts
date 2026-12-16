@@ -1,25 +1,10 @@
 import "server-only"
-import { cacheLife } from "next/cache"
 import fallbackData from "@/data/github-fallback.json"
 import { blurbs } from "@/lib/blurbs"
 import type { GhEvent, GhRepo, GhUser, GithubBundle } from "@/lib/types"
 
-const USER = "sajid-ahmed2816"
+const USER = "abdulrehman6"
 const ENDPOINT = "https://api.github.com"
-
-/**
- * Homepages that answered with an error page when this profile was built.
- * A different URL on the repository still shows up.
- */
-const closedHomepages = new Set([
-  "https://react-portfolio-six-steel.vercel.app",
-  "https://e-commerce-backend-rho-flame.vercel.app",
-  "https://task-management-frontend-iota-pink.vercel.app",
-  "https://task-management-backend-orcin-six.vercel.app",
-  "https://client-management-dashboard-mu.vercel.app",
-])
-
-const clientDesk = "https://client-management-dashboard-obim.vercel.app"
 
 function safeHttpUrl(value: unknown): string | null {
   if (typeof value !== "string") return null
@@ -34,30 +19,14 @@ function safeHttpUrl(value: unknown): string | null {
   }
 }
 
-function publicHomepage(name: string, homepage: string | null) {
-  const normalized = homepage?.replace(/\/$/, "") ?? null
-  if (
-    name === "client-management-dashboard" &&
-    (normalized === null ||
-      normalized === "https://client-management-dashboard-mu.vercel.app")
-  ) {
-    return clientDesk
-  }
-  if (normalized && closedHomepages.has(normalized)) return null
-  return homepage
-}
-
 function presentRepo(repo: GhRepo): GhRepo {
   const description = repo.description?.trim()
-  const name = repo.name === USER ? "profile-readme" : repo.name
   return {
     ...repo,
-    name,
     description:
-      repo.name === USER
-        ? "Profile repository for the GitHub README."
-        : description || blurbs[repo.name] || null,
-    homepage: publicHomepage(repo.name, repo.homepage),
+      description ||
+      blurbs[repo.name] ||
+      (repo.name === USER ? "GitHub profile repository." : null),
   }
 }
 
@@ -232,8 +201,6 @@ function savedBundle(): GithubBundle {
 }
 
 export async function loadGithub(): Promise<GithubBundle> {
-  "use cache"
-  cacheLife("hours")
   try {
     return await fetchLive()
   } catch {

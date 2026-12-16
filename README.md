@@ -1,8 +1,23 @@
 # Abdul Rehman
 
-A profile page for Abdul Rehman, a MERN stack developer in Lahore. It follows the shape of a public GitHub profile: the bio, the skills, six written-up repositories, and the rest of the public repository list.
+AI/ML engineer and backend developer in Lahore.
 
-## Run locally
+- Email: [rehman678@gmail.com](mailto:rehman678@gmail.com)
+- Phone: [0333 4785050](tel:+923334785050)
+- Website: [abdulrehman.cc](https://abdulrehman.cc)
+- Profile site: [abdulrehman6.github.io/abdulrehman6](https://abdulrehman6.github.io/abdulrehman6/)
+
+I build Laravel and PHP services, WordPress and Shopify sites, and tools that use a model for scoring or writing.
+
+## Selected work
+
+- [JobPilot](https://github.com/abdulrehman6/job-find-and-apply-agent) finds matching jobs, scores them, and emails a cover letter only after approval.
+- [Simmer](https://github.com/abdulrehman6/simmer-recipe-sharing-platform) is a Next.js recipe sharing platform.
+- [Personal website](https://my-personal-website-delta-seven.vercel.app) is the live introduction and project list. The same practice is at [abdulrehman.cc](https://abdulrehman.cc).
+- [Kite ride assistant](https://github.com/abdulrehman6/Kite-ride-assistant) is a Python project.
+- [Tookan deliveries](https://github.com/abdulrehman6/Tookan-integration) is a PHP integration for Tookan.
+
+## Run the site in this repository
 
 ```bash
 npm install
@@ -11,6 +26,4 @@ npm run dev
 
 Open [http://127.0.0.1:3847](http://127.0.0.1:3847).
 
-The repository list and recent activity are read from the public GitHub API and kept for about an hour. If GitHub does not answer, the page uses the saved copy in `src/data/github-fallback.json`.
-
-Dates and times on the page are shown in Lahore time (PKT).
+GitHub Pages publishes the static build from `.github/workflows/pages.yml` on every push to `main`. In the repository, set **Settings → Pages → Build and deployment** to **GitHub Actions** once. The site is then at https://abdulrehman6.github.io/abdulrehman6/.

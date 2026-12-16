@@ -1,8 +1,20 @@
 import type { NextConfig } from "next";
 
+const githubPages = process.env.GITHUB_PAGES === "true";
+
 const nextConfig: NextConfig = {
-  cacheComponents: true,
+  ...(githubPages
+    ? {
+        output: "export",
+        basePath: "/abdulrehman6",
+        assetPrefix: "/abdulrehman6/",
+      }
+    : {
+        cacheComponents: true,
+        partialPrefetching: true,
+      }),
   images: {
+    unoptimized: githubPages,
     remotePatterns: [
       {
         protocol: "https",
@@ -11,7 +23,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

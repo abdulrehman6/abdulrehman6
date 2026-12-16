@@ -158,7 +158,7 @@ export function RepoBrowser({ repos }: { repos: GhRepo[] }) {
                 {repo.description ?? "No description on GitHub."}
               </p>
               <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-                {repo.name === "profile-readme" ? (
+                {repo.name === "abdulrehman6" ? (
                   <Badge variant="outline" className="rounded-full">
                     Profile README
                   </Badge>

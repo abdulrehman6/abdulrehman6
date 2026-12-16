@@ -18,9 +18,9 @@ const display = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Abdul Rehman — MERN developer in Lahore",
+  title: "Abdul Rehman — AI and backend developer in Lahore",
   description:
-    "Abdul Rehman builds MERN applications from Lahore and is studying machine learning. Public repositories, selected work, and contact.",
+    "Abdul Rehman builds backend systems and AI tools from Lahore. Public repositories, selected work, and contact.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
