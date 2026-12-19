@@ -5,7 +5,7 @@ AI/ML engineer and backend developer in Lahore.
 - Email: [abdulrehman_master@hotmail.com](mailto:abdulrehman_master@hotmail.com)
 - Phone: [+92333 4785050](tel:+923334785050)
 - Profile site: [abdulrehman-engineer.vercel.app](https://abdulrehman-engineer.vercel.app/)
-
+- My Bot: https://daily-cut.apps.grok.bot
 I build Laravel and PHP services, WordPress and Shopify sites, and tools that use a model for scoring or writing.
 
 ## Selected work
