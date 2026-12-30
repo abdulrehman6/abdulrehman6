@@ -1,6 +1,6 @@
 # Abdul Rehman
 
-AI/ML engineer and backend developer in Lahore.
+AI & Full Stack Engineer (LLM & Agentic Workflows).
 
 - Email: [abdulrehman_master@hotmail.com](mailto:abdulrehman_master@hotmail.com)
 - Phone: [+92333 4785050](tel:+923334785050)
